@@ -1,4 +1,4 @@
-import { createBrowserRouter } from "react-router-dom";
+import { createHashRouter } from "react-router-dom";
 
 import { Home } from "./pages/home";
 import { Detail } from "./pages/detail";
@@ -6,7 +6,7 @@ import { NotFound } from "./pages/notfound";
 // @ts-expect-error The JSX module has no declaration file.
 import { Layout } from "./components/layout";
 
-export const router = createBrowserRouter([
+export const router = createHashRouter([
     {
         element: <Layout />,
         children: [{
