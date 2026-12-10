@@ -1,0 +1,185 @@
+.container {
+    margin: 0 14px;
+}
+
+form {
+    width: 100%;
+    display: flex;
+    gap: 14px;
+}
+
+form input {
+    width: 100%;
+    height: 50px;
+    border-radius: 8px;
+    border: none;
+    padding: 0 10px;
+    font-size: 16px;
+    outline: none;
+}
+
+form button {
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    margin: 0;
+    padding: 0;
+    table-layout: fixed;
+    border-spacing: 0 14px;
+}
+
+table caption {
+    margin: 0.5em 0 0.75em;
+    font-size: 16px;
+}
+
+.th {
+    color: #fff;
+}
+
+.tr {
+    background-color: #1e1e1e;
+    border-radius: 8px;
+    height: 50px;
+    transition: all 1s;
+}
+.tr:hover {
+    background-color: #2e2e2e;
+}
+
+td:first-child,
+th:first-child {
+    border-radius: 8px 0 0 8px;
+}
+
+td:last-child,
+th:last-child {
+    border-radius: 0 8px 8px 0;
+}
+
+table th,
+table td {
+    padding: 14px;
+    text-align: center;
+}
+
+.tdLabel {
+    font-weight: bold;
+    font-size: 18px;
+    color: #fff;
+}
+
+.tdProfit {
+    color: #12f98a;
+
+}
+
+.tdLoss {
+    color: #f91257;
+    font-weight: bold;
+} 
+.btnMore{
+    background-color: #30beff;
+    padding: 8px 24px;
+    color: #fff;
+    margin: 10px 0;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.name{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo{
+    width: 30px;
+    height: 30px;
+    transition: all 1s;
+}
+.logo:hover{
+    transform: scale(1.1);
+    z-index: 999;
+}
+
+/* RESPONSIVIDADE TABAELA */
+
+
+@media screen and (max-width: 600px) {
+
+
+    .name img {
+        margin-left: 14px;
+    }
+
+    table {
+        width: 100%;
+        border: 0;
+        border-collapse: collapse;
+        margin-top: 20px;
+    }
+
+    table thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+    }
+
+    table tbody tr,
+    .tr {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        margin-bottom: 14px;
+        overflow: hidden;
+    }
+
+    table td {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        width: 100%;
+        box-sizing: border-box;
+        padding: 12px;
+        text-align: right;
+        font-size: 14px;
+        border-bottom: 1px solid #afafaf;
+        overflow-wrap: anywhere;
+    }
+
+    table td::before {
+        content: attr(data-label);
+        flex-shrink: 0;
+        font-weight: bold;
+        text-transform: uppercase;
+        text-align: left;
+    }
+
+    table td:last-child {
+        border-bottom: 0;
+    }
+
+    td:first-child,
+    th:first-child,
+    td:last-child,
+    th:last-child {
+        border-radius: 0;
+    }
+}
